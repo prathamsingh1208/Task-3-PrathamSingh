@@ -1,0 +1,24 @@
+=== Tech Stack Recommender ===
+Enter at least 3 skills separated by commas.
+Example: python, cloud computing, automation
+(type 'list' to see all skills I know, 'quit' to exit)
+
+Your skills: python, cloud computing, automation
+
+--- Top 3 career paths for you ---
+
+1. Cloud Engineer  (54.3% match)
+   You already have: cloud, automation
+   Skills to learn : aws, azure, linux, terraform, networking
+
+2. Cloud Architect  (37.5% match)
+   You already have: cloud
+   Skills to learn : aws, azure, networking, security, kubernetes, terraform
+
+3. Cybersecurity Analyst  (18.9% match)
+   You already have: python, automation
+   Skills to learn : security, networking, linux, cryptography
+
+Try again? (y/n): n
+
+Thanks for using the recommender. Bye!
